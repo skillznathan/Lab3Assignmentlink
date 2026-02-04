@@ -1,0 +1,9 @@
+[submodule "LAB3PART1"]
+	path = LAB3PART1
+	url = https://github.com/skillznathan/LAB3PART1.git
+[submodule "LAB3PART2"]
+	path = LAB3PART2
+	url = https://github.com/skillznathan/LAB3PART2.git
+[submodule "LAB3-PART3"]
+	path = LAB3-PART3
+	url = https://github.com/skillznathan/LAB3-PART3.git
